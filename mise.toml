@@ -1,0 +1,13 @@
+[tools]
+aws-sam-cli = { version = "latest", symlink_bins = "true" }
+pre-commit = "latest"
+python = ["3.14", "3.12", "3.11", "3.10"]
+spectral = "latest"
+uv = "latest"
+
+[settings]
+python.compile = true
+python.uv_venv_auto = "create|source"
+
+[env]
+_.python.venv = { path = ".venv", python = "3.14", uv_create_args = ['--seed'] }

@@ -1,0 +1,7 @@
+extends: ["spectral:oas", "spectral:asyncapi", "spectral:arazzo"]
+overrides:
+  - files:
+      - "openapi.yaml"
+    rules:
+      oas3-valid-schema-example: "off"
+      oas3-valid-media-example: "off"
